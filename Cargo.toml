@@ -1,0 +1,129 @@
+[package]
+name = "rust_examples"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[dependencies]
+
+# Examples live in src/examples/, which Cargo does not auto-discover.
+
+[[example]]
+name = "t01_basics"
+path = "src/examples/t01_basics.rs"
+
+[[example]]
+name = "t02_types"
+path = "src/examples/t02_types.rs"
+
+[[example]]
+name = "t03_control_flow"
+path = "src/examples/t03_control_flow.rs"
+
+[[example]]
+name = "t04_functions"
+path = "src/examples/t04_functions.rs"
+
+[[example]]
+name = "t05_ownership"
+path = "src/examples/t05_ownership.rs"
+
+[[example]]
+name = "t06_structs"
+path = "src/examples/t06_structs.rs"
+
+[[example]]
+name = "t07_enums_match"
+path = "src/examples/t07_enums_match.rs"
+
+[[example]]
+name = "t08_option_result"
+path = "src/examples/t08_option_result.rs"
+
+[[example]]
+name = "t09_strings"
+path = "src/examples/t09_strings.rs"
+
+[[example]]
+name = "t10_vec"
+path = "src/examples/t10_vec.rs"
+
+[[example]]
+name = "t11_hashmap"
+path = "src/examples/t11_hashmap.rs"
+
+[[example]]
+name = "t12_collections_more"
+path = "src/examples/t12_collections_more.rs"
+
+[[example]]
+name = "t13_traits"
+path = "src/examples/t13_traits.rs"
+
+[[example]]
+name = "t14_generics"
+path = "src/examples/t14_generics.rs"
+
+[[example]]
+name = "t15_lifetimes"
+path = "src/examples/t15_lifetimes.rs"
+
+[[example]]
+name = "t16_closures"
+path = "src/examples/t16_closures.rs"
+
+[[example]]
+name = "t17_iterators"
+path = "src/examples/t17_iterators.rs"
+
+[[example]]
+name = "t18_iterators_adv"
+path = "src/examples/t18_iterators_adv.rs"
+
+[[example]]
+name = "t19_smart_pointers"
+path = "src/examples/t19_smart_pointers.rs"
+
+[[example]]
+name = "t20_interior_mutability"
+path = "src/examples/t20_interior_mutability.rs"
+
+[[example]]
+name = "t21_threads"
+path = "src/examples/t21_threads.rs"
+
+[[example]]
+name = "t22_sync"
+path = "src/examples/t22_sync.rs"
+
+[[example]]
+name = "t23_modules"
+path = "src/examples/t23_modules.rs"
+
+[[example]]
+name = "t24_patterns"
+path = "src/examples/t24_patterns.rs"
+
+[[example]]
+name = "t25_macros_misc"
+path = "src/examples/t25_macros_misc.rs"
+
+[[example]]
+name = "t26_numbers"
+path = "src/examples/t26_numbers.rs"
+
+[[example]]
+name = "t27_file_io"
+path = "src/examples/t27_file_io.rs"
+
+[[example]]
+name = "t28_algorithms"
+path = "src/examples/t28_algorithms.rs"
+
+[[example]]
+name = "t29_patterns_design"
+path = "src/examples/t29_patterns_design.rs"
+
+[[example]]
+name = "t30_mini_programs"
+path = "src/examples/t30_mini_programs.rs"
